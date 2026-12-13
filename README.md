@@ -1,3 +1,5 @@
+![MK-TypeSprint — project banner](assets/banner.svg)
+
 # MK TypeSprint
 
 **Free, private typing-speed test with WPM tracking, code practice, and progress history. No signup.**
